@@ -28,13 +28,17 @@ I'm a graduate student exploring the world of data science, statistics, and mach
 
 Currently learning, experimenting, occasionally debugging the same line of code 17 times, and becoming a little better every day. 🎀
 
+## 🐾 featured project
+
+**[Dallas Animal Shelter Outcome Prediction](https://github.com/overfitandchilll/dallas-animal-shelter-outcome-prediction)** — predicting which shelter dogs and cats are at risk on the day they arrive, using XGBoost, Random Forest and SHAP, plus a Streamlit risk assistant and dashboard. *(spoiler: cats need more love 🐱)*
+
 ## 🧁 my tech corner
 
 *my current collection of digital tools ♡*
 
 ୨ৎ **Languages:** Python · R · SQL · SAS
 
-୨ৎ **Data & ML:** NumPy · Pandas · Scikit-learn
+୨ৎ **Data & ML:** NumPy · Pandas · Scikit-learn · XGBoost · CatBoost · SHAP · Streamlit
 
 ୨ৎ **Visualization:** Power BI · Tableau · Excel
 
