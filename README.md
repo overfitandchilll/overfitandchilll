@@ -11,12 +11,12 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-C9828C?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/manasa-prakash-a53b57214/)
 [![Email](https://img.shields.io/badge/Email-E8B8BC?style=flat-square&logo=gmail&logoColor=59454A)](mailto:manasakprakash432@gmail.com)
 
-</div>
-
 [![Python](https://img.shields.io/badge/Python-C9828C?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
 [![R](https://img.shields.io/badge/R-E8B8BC?style=flat-square&logo=r&logoColor=59454A)](https://www.r-project.org/)
 [![SQL](https://img.shields.io/badge/SQL-F5EBDD?style=flat-square&logo=postgresql&logoColor=59454A)](https://www.postgresql.org/)
 [![Machine Learning](https://img.shields.io/badge/Machine_Learning-C9828C?style=flat-square&logo=scikitlearn&logoColor=white)](https://scikit-learn.org/)
+
+</div>
 
 ## 🎀 featured projects
 
