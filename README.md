@@ -1,64 +1,54 @@
-
-
 <div align="center">
 
 # ୨ৎ overfitandchilll ୨ৎ
 
 ### 🐰 soft heart, sharp logic, curious mind.
 
-*romanticizing algorithms & making data make sense ♡*
+**Manasa Prakash** · M.S. Applied Statistics & Data Science @ UT Arlington · 4+ years in data analytics
 
-🎀 Applied Statistics & Data Science grad student  
-🌷 aspiring data scientist · lifelong learner · curious by nature
+*building machine learning projects that hold up on data they've never seen ♡*
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-C9828C?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/manasa-prakash-a53b57214/)
+[![Email](https://img.shields.io/badge/Email-E8B8BC?style=flat-square&logo=gmail&logoColor=59454A)](mailto:manasakprakash432@gmail.com)
+
+</div>
 
 [![Python](https://img.shields.io/badge/Python-C9828C?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
 [![R](https://img.shields.io/badge/R-E8B8BC?style=flat-square&logo=r&logoColor=59454A)](https://www.r-project.org/)
 [![SQL](https://img.shields.io/badge/SQL-F5EBDD?style=flat-square&logo=postgresql&logoColor=59454A)](https://www.postgresql.org/)
 [![Machine Learning](https://img.shields.io/badge/Machine_Learning-C9828C?style=flat-square&logo=scikitlearn&logoColor=white)](https://scikit-learn.org/)
 
-♡ ───────── ⋆౨ৎ˚⟡˖ ࣪ ───────── ♡
+## 🎀 featured projects
 
-</div>
+### 🩺 [Parkinson's Disease Classification Using Voice Biomarkers](https://github.com/overfitandchilll/parkinsons-voice-classification)
+`R` · `SVM` · `Random Forest` · `PCA` · `grouped cross-validation`
 
-## 🌸 a little about me
+Can short voice recordings tell Parkinson's patients apart from healthy controls, and does that hold for **people the model has never seen**? I compared six models using participant-level validation, so no person's recordings ended up in both training and testing. The SVM reached **0.955 F1** in cross-validation, but the strict holdout showed the models couldn't yet recognise healthy voices in new people, and I traced why (8 healthy participants, heavy class imbalance).
+*Team of 2 · Data Mining with Information Visualization, Fall 2026*
 
-Hi, I'm **Manasa**! ♡
+### 🐾 [Dallas Animal Shelter Outcome Prediction](https://github.com/overfitandchilll/dallas-animal-shelter-outcome-prediction)
+`Python` · `XGBoost` · `SHAP` · `Streamlit` · `Plotly`
 
-I'm a graduate student exploring the world of data science, statistics, and machine learning. I love figuring out how things work, finding patterns in data, and turning curious questions into meaningful insights.
+Predicts, on the day a dog or cat arrives, which animals are at risk of a non-live outcome, using only intake-day information. XGBoost reached **0.643 average precision (4x the baseline)** on a held-out year, explained with SHAP and delivered through a Streamlit risk assistant and an interactive dashboard. *(spoiler: cats need more love 🐱)*
+*Team of 4 · I led data cleaning, record linkage of 128K records into 68,927 shelter stays, and EDA*
 
-Currently learning, experimenting, occasionally debugging the same line of code 17 times, and becoming a little better every day. 🎀
+### 🚲 [Daily Bike Rental Demand Forecasting](https://github.com/overfitandchilll/bike-rental-demand-forecasting)
+`R` · `ARIMA` · `Holt-Winters` · `regression` · `random forest`
 
-## 🐾 featured project
-
-**[Dallas Animal Shelter Outcome Prediction](https://github.com/overfitandchilll/dallas-animal-shelter-outcome-prediction)** — predicting which shelter dogs and cats are at risk on the day they arrive, using XGBoost, Random Forest and SHAP, plus a Streamlit risk assistant and dashboard. *(spoiler: cats need more love 🐱)*
+Compares classic time series models with weather-based regression for forecasting daily bike rentals. Regression with weather won one day ahead (**49% lower RMSE** than the benchmark), but the simple seasonal naive model won 92 days out.
+*Team of 3 · ASDS 5306, Fall 2026 · I built the code, report and slides*
 
 ## 🧁 my tech corner
 
-*my current collection of digital tools ♡*
-
 ୨ৎ **Languages:** Python · R · SQL · SAS
 
-୨ৎ **Data & ML:** NumPy · Pandas · Scikit-learn · XGBoost · CatBoost · SHAP · Streamlit
+୨ৎ **ML & stats:** Scikit-learn · XGBoost · CatBoost · SHAP · regression · classification · time series · PCA · cross-validation
 
-୨ৎ **Visualization:** Power BI · Tableau · Excel
+୨ৎ **Visualization:** Matplotlib · Seaborn · Plotly · Streamlit · Power BI · Tableau
 
-୨ৎ **Databases & workflow:** MySQL · MongoDB · Oracle · Git · GitHub
+୨ৎ **Data & workflow:** MySQL · Oracle · MongoDB · Git · GitHub
 
-୨ৎ **Currently exploring:** AI-assisted development · LangChain
-
-## 🎀 things that make me, me
-
-🎧 **Old-school rap** — some things never go out of style.
-
-🍿 **Netflix dramas** — just one more episode. Famous last words.
-
-🥊 **UFC** — because apparently I enjoy controlled chaos in all forms.
-
-🏋🏻‍♀️ **Lifting weights** — building strength, one rep at a time.
-
-📚 **An unapologetic bookworm** — from self-help and personal growth to high fantasy that consumes my entire personality.
-
-🐰 **Forever curious** — whether it's a new algorithm, a random rabbit hole, or a completely unnecessary late-night research session.
+🌷 **Currently learning:** deep learning & neural networks · generative AI & LLMs · LangChain · advanced regression
 
 ## 🩷 the overfit & chill philosophy
 
@@ -66,13 +56,9 @@ Currently learning, experimenting, occasionally debugging the same line of code 
 
 Training accuracy is cute, but generalization is cuter. ♡
 
----
+<sub>off the clock: old-school rap 🎧 · lifting 🏋🏻‍♀️ · UFC 🥊 · one more episode 🍿</sub>
 
 <div align="center">
-
-*stay curious, lift heavy, read wildly & don't overfit your dreams.*
-
-<!-- made with love & a little overfitting 🎀 -->
 
 🐰 🎀 🌷
 
